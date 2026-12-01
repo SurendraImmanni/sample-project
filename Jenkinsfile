@@ -6,7 +6,7 @@ pipeline {
     buildDiscarder(logRotator(numToKeepStr: '10'))
     timeout(time: 15, unit: 'MINUTES')
   }
-
+########################### ENVIRONMENTS WILL START *********************************
   environment {
     WEB_HOST = 'ubuntu@172.31.0.228'      // web server PRIVATE IP
     WEB_URL  = 'http://172.31.0.228'      // used by the Verify stage
